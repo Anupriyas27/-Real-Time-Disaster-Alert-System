@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "type": "earthquake",
+    "magnitude": 6.2,
+    "text": "Strong shaking reported in downtown area",
+    "timestamp": "2025-01-01T10:00:00Z",
+    "location": {"lat": 28.7041, "lon": 77.1025, "city": "Delhi"}
+  }
+]

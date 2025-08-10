@@ -1,0 +1,11 @@
+flask
+flask-cors
+kafka-python
+pyspark==3.3.2
+scikit-learn
+pandas
+numpy
+requests
+joblib
+sqlalchemy
+geopy
